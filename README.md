@@ -13,6 +13,9 @@ Responder preguntas como:
 ¿Cómo varía la competitividad según ruta, anticipación de compra o temporada?
 ¿Cuán sensible es la métrica de competitividad ante cambios externos (por ejemplo, variaciones de precio o de cobertura de datos)?
 ¿El pipeline está funcionando bien? (métricas de control para detectar incidencias a tiempo)
+
+
+
 🧱 Arquitectura
 Fuentes de datos  →  Extracción  →  Transformación  →  Carga  →  Power BI
  [COMPLETAR]         (Python)       (Pandas)          (SQL)      (Tablero)
@@ -22,7 +25,14 @@ Extract: obtención de los datos de vuelos desde [COMPLETAR: archivos CSV / API 
 Transform: limpieza, estandarización y validación (duplicados, nulos, formatos de fecha, moneda, rutas).
 Load: almacenamiento en [COMPLETAR: SQLite / PostgreSQL / BigQuery / CSV procesados].
 Monitoreo: métricas de control del ETL (cantidad de registros, % de nulos, duplicados, rangos válidos).
+
+
+
 Visualización: tablero en Power BI conectado a los datos procesados.
+
+
+
+
 🛠️ Stack tecnológico
 Área	Herramientas
 Lenguaje	Python
