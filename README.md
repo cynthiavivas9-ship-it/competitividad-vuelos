@@ -1,4 +1,4 @@
-✈️# competitividad-vuelos
+✈️competitividad-vuelos
 
 
 Pipeline ETL y tablero de análisis para monitorear la competitividad de precios de vuelos: extrae datos, los limpia y valida, los carga en una base consultable con SQL y los visualiza en Power BI.
